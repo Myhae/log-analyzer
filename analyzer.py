@@ -36,3 +36,21 @@ def most_common_error(errors):
         return None
 
     return max(errors, key=errors.get)
+
+def main():
+    lines = read_log_file()
+
+    errors, warnings, info, error_messages = analyze_logs(lines)
+
+    print(f"Errors: {errors}")
+    print(f"Warnings: {warnings}")
+    print(f"Info: {info}")
+
+    common_error = most_common_error(error_messages)
+
+    if common_error:
+        print(f"Most common error: {common_error}")
+
+
+if __name__ == "__main__":
+    main()
