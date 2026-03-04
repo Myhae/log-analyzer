@@ -30,3 +30,9 @@ def analyze_logs(lines):
             info_count += 1
 
     return error_count, warning_count, info_count, errors
+
+def most_common_error(errors):
+    if not errors:
+        return None
+
+    return max(errors, key=errors.get)
