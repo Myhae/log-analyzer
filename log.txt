@@ -1,0 +1,7 @@
+INFO User logged in
+ERROR Database connection failed
+WARNING Disk space low
+ERROR Database connection failed
+INFO User logged out
+ERROR Timeout occurred
+WARNING Memory usage high
